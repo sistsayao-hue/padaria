@@ -23,39 +23,37 @@ function Header({ carrinho = [] }) {
         setMenuAberto(false);
     }
 
-    // Navegação para as seções
     function irParaSecao(id) {
         fecharMenu();
 
-        if (location.pathname !== "/") {
-            navigate("/#" + id);
-        } else {
-            window.history.replaceState(null, "", "/#" + id);
-
-            document.getElementById(id)?.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-        }
+        navigate({
+            pathname: "/",
+            hash: `#${id}`
+        });
     }
 
-    // Detecta o hash e realiza a rolagem
     useEffect(() => {
+
         if (location.pathname === "/" && location.hash) {
+
             const id = location.hash.substring(1);
 
             const timer = setTimeout(() => {
+
                 document.getElementById(id)?.scrollIntoView({
                     behavior: "smooth",
                     block: "start"
                 });
-            }, 150);
+
+            }, 200);
 
             return () => clearTimeout(timer);
         }
+
     }, [location.pathname, location.hash]);
 
     return (
+
         <header>
 
             <nav>
@@ -67,12 +65,11 @@ function Header({ carrinho = [] }) {
                     ☰
                 </span>
 
-                {/* MENU PRINCIPAL */}
                 <ul className="navpadaria">
 
                     <li className="itemnav">
                         <a
-                            href="/#bolos"
+                            href="#bolos"
                             onClick={(e) => {
                                 e.preventDefault();
                                 irParaSecao("bolos");
@@ -84,7 +81,7 @@ function Header({ carrinho = [] }) {
 
                     <li className="itemnav">
                         <a
-                            href="/#pao"
+                            href="#pao"
                             onClick={(e) => {
                                 e.preventDefault();
                                 irParaSecao("pao");
@@ -96,7 +93,7 @@ function Header({ carrinho = [] }) {
 
                     <li className="itemnav">
                         <a
-                            href="/#folhados"
+                            href="#folhados"
                             onClick={(e) => {
                                 e.preventDefault();
                                 irParaSecao("folhados");
@@ -108,7 +105,6 @@ function Header({ carrinho = [] }) {
 
                 </ul>
 
-                {/* AÇÕES */}
                 <div className="acoes">
 
                     {location.pathname !== "/" && (
@@ -151,14 +147,13 @@ function Header({ carrinho = [] }) {
 
             </nav>
 
-            {/* MENU MOBILE */}
             <div className={`menu2 ${menuAberto ? "" : "disable"}`}>
 
                 <ul>
 
                     <li>
                         <a
-                            href="/#pao"
+                            href="#pao"
                             onClick={(e) => {
                                 e.preventDefault();
                                 irParaSecao("pao");
@@ -170,7 +165,7 @@ function Header({ carrinho = [] }) {
 
                     <li>
                         <a
-                            href="/#bolos"
+                            href="#bolos"
                             onClick={(e) => {
                                 e.preventDefault();
                                 irParaSecao("bolos");
@@ -182,7 +177,7 @@ function Header({ carrinho = [] }) {
 
                     <li>
                         <a
-                            href="/#folhados"
+                            href="#folhados"
                             onClick={(e) => {
                                 e.preventDefault();
                                 irParaSecao("folhados");

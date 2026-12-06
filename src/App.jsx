@@ -12,7 +12,6 @@ import Pagamento from "./Components/Pagamento";
 import Footer from "./Components/Footer";
 
 function App() {
-
     const [carrinho, setCarrinho] = useState([]);
 
     function adicionarCarrinho(produto) {
@@ -23,13 +22,12 @@ function App() {
     }
 
     return (
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
 
             <Header carrinho={carrinho} />
 
             <Routes>
 
-                {/* Página inicial */}
                 <Route
                     path="/"
                     element={
@@ -42,7 +40,6 @@ function App() {
                     }
                 />
 
-                {/* Carrinho */}
                 <Route
                     path="/carrinho"
                     element={
@@ -50,13 +47,11 @@ function App() {
                     }
                 />
 
-                {/* Login */}
                 <Route
                     path="/login"
                     element={<Login />}
                 />
 
-                {/* Checkout */}
                 <Route
                     path="/checkout"
                     element={
@@ -64,7 +59,6 @@ function App() {
                     }
                 />
 
-                {/* Pagamento */}
                 <Route
                     path="/pagamento"
                     element={
@@ -74,7 +68,6 @@ function App() {
 
             </Routes>
 
-            {/* Rodapé */}
             <Footer />
 
         </BrowserRouter>
