@@ -1,0 +1,131 @@
+
+.pagamento-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.pagamento-container h1 {
+    color: #5f7e2e;
+    margin-bottom: 10px;
+}
+
+.pagamento-container > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.pagamento-layout {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    gap: 25px;
+    align-items: start;
+}
+
+.pagamento-form,
+.pagamento-resumo {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.pagamento-form h2,
+.pagamento-resumo h2 {
+    color: #5f7e2e;
+    margin-bottom: 20px;
+}
+
+.opcoes-pagamento {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.opcoes-pagamento label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.opcoes-pagamento label:hover {
+    border-color: #5f7e2e;
+}
+
+.detalhe-pagamento {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f5f7f2;
+    border-radius: 8px;
+}
+
+.detalhe-pagamento h3 {
+    color: #5f7e2e;
+    margin-bottom: 12px;
+}
+
+.detalhe-pagamento p {
+    color: #555;
+}
+
+.detalhe-pagamento label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+.detalhe-pagamento input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.confirmar-pagamento {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: #5f7e2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirmar-pagamento:hover {
+    background: #456020;
+}
+
+.pagamento-produto {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.pagamento-total {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.voltar-checkout {
+    display: inline-block;
+    margin-top: 25px;
+    color: #5f7e2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .pagamento-layout {
+        grid-template-columns: 1fr;
+    }
+}

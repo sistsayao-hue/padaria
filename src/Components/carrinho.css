@@ -1,0 +1,53 @@
+
+.carrinho-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 25px;
+    color: #493326;
+}
+
+.carrinho-page h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.lista-carrinho {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.item-carrinho {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.item-carrinho h3 {
+    margin: 0 0 10px;
+}
+
+.item-carrinho p {
+    color: #a65c32;
+    font-weight: bold;
+}
+
+.resumo {
+    background: #fff8f1;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.finalizar {
+    background: chocolate;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+}

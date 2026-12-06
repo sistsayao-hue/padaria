@@ -1,0 +1,114 @@
+
+.checkout-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.checkout-container h1 {
+    color: #5f7e2e;
+    margin-bottom: 10px;
+}
+
+.checkout-subtitulo {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    gap: 25px;
+    align-items: start;
+}
+
+.checkout-form,
+.checkout-resumo {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.checkout-form h2,
+.checkout-resumo h2 {
+    color: #5f7e2e;
+    margin-bottom: 20px;
+}
+
+.checkout-form h2:not(:first-child) {
+    margin-top: 25px;
+}
+
+.checkout-form label {
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.checkout-form input:not([type="radio"]) {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.opcoes-entrega {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.opcoes-entrega label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: normal;
+}
+
+.resumo-produto {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.editar-carrinho {
+    display: inline-block;
+    margin-top: 20px;
+    color: #5f7e2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.checkout-botao {
+    background: #5f7e2e;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.checkout-botao:hover {
+    background: #456020;
+}
+
+@media (max-width: 700px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-container {
+        width: 95%;
+    }
+
+}

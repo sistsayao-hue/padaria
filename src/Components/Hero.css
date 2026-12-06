@@ -1,0 +1,83 @@
+
+/* SEÇÃO HERO */
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("cake.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+/* TÍTULO */
+.fraseum {
+    text-align: center;
+    color: #FFFFFF;
+    font-size: clamp(45px, 5vw, 75px);
+    padding-top: 3%;
+
+    text-shadow:
+        3px 3px 4px #000000,
+        0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+.textos {
+    margin-top: 2%;
+    margin-left: 25%;
+    width: fit-content;
+    text-align: left;
+}
+
+.textos p {
+    color: #FFFFFF;
+    font-size: clamp(25px, 4vw, 42px);
+    margin-bottom: 15px;
+
+    text-shadow:
+        2px 3px 5px #000000,
+        0 0 10px rgba(0, 0, 0, 0.9);
+    font-weight: 700;
+}
+/* RESPONSIVIDADE */
+
+@media (max-width: 500px) {
+
+    .hero {
+        min-height: 100vh;
+        background-position: center;
+    }
+
+    .fraseum {
+        font-size: clamp(32px, 8vw, 45px);
+        padding-top: 8%;
+    }
+
+    .textos {
+        margin-top: 8%;
+        margin-left: 5%;
+        width: 90%;
+    }
+
+    .textos p {
+        font-size: clamp(20px, 5vw, 28px);
+    }
+
+}
+
+.voltar {
+    background: #8b4513;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.voltar:hover {
+    background: #65320e;
+}
